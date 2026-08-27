@@ -85,15 +85,16 @@ export default function App() {
     dispatch,
   ] = useReducer(reducer, initialState);
   const { result } = useFlight(fro, "best_flights");
-  // console.log(result);
-  // const [selectedFlight, setSelectedFlight] = useState(result);
+
   const [details, setDetails] = useState(() => {
     const savedDetails = localStorage.getItem("details");
     return savedDetails ? JSON.parse(savedDetails) : [];
   });
+
   const [selectedId, setSelectedId] = useState("");
   const [fareId, setFareId] = useState("");
   const [serviceId, setServiceId] = useState("");
+
   const [bookedFlight, setBookedFlight] = useState(() => {
     const savedFlight = localStorage.getItem("bookedFlight");
     return savedFlight ? JSON.parse(savedFlight) : [];
@@ -176,12 +177,12 @@ export default function App() {
     localStorage.setItem("fro", fro);
     localStorage.setItem("to", to);
     localStorage.setItem("trip", trip);
-    localStorage.setItem("details", details);
-  }, [fro, to, trip, dateDpt, dateArr, details]);
+  }, [fro, to, trip, dateDpt, dateArr]);
 
   useEffect(() => {
     localStorage.setItem("bookedFlight", JSON.stringify(bookedFlight));
-  }, [bookedFlight]);
+    localStorage.setItem("details", JSON.stringify(details));
+  }, [bookedFlight, details]);
 
   return (
     <div>
