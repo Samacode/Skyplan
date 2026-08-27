@@ -1,0 +1,51 @@
+.modalFlight {
+  position: fixed;
+  inset: 0;
+  background-color: #000000aa;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.modalContent {
+  position: absolute;
+  background-color: #fff;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  max-width: 250rem;
+  /* margin: 10vh auto; */
+  padding: 1rem;
+  padding-inline: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 1em #000000aa;
+  color: white;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  margin-block: 30px;
+}
+
+.modalFlight h1 {
+  color: #000;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.btnContainer {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (width < 600px) {
+  .btnContainer {
+    flex-direction: column;
+    justify-content: center;
+  }
+}

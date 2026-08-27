@@ -1,0 +1,26 @@
+.trips {
+  color: #fff;
+  background-color: #37b3a7;
+}
+
+.views {
+  display: flex;
+  justify-content: space-between;
+  max-inline-size: 90%;
+  margin-inline: auto;
+  gap: 50px;
+  padding-top: 50px;
+
+  @media (width < 1000px) {
+    display: block;
+  }
+}
+
+.leftView {
+  flex: 1;
+  /* border: 1px solid red; */
+}
+
+.rightView {
+  /* border: 1px solid blue; */
+}

@@ -1,0 +1,73 @@
+.dateTime {
+  display: block;
+  padding: 3px;
+  background: white;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.dateTime li {
+  padding: 0px;
+  padding-block: 10px;
+  padding-inline: 10px;
+}
+
+.line {
+  display: none;
+}
+
+.dateTime h2 {
+}
+
+.dateTime p {
+}
+
+.dateTime img {
+  padding: 16px 50px;
+  margin-inline: auto;
+}
+
+.dateTime button {
+  margin-inline-start: 10px;
+}
+
+@media (min-width: 1000px) {
+  .dateTime {
+    display: flex;
+    position: absolute;
+    justify-content: space-around;
+    padding: 25px;
+    border-radius: 10px;
+    align-items: center;
+    left: 10%;
+    right: 10%;
+    bottom: -10%;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+  }
+  .dateTime div {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 5px;
+  }
+
+  .dateTime li {
+  }
+
+  .line {
+    border: 1px solid #ddd;
+    height: auto;
+  }
+
+  .dateTime h2 {
+  }
+
+  .dateTime p {
+  }
+
+  .dateTime img {
+    background: #009688;
+    padding: 16px;
+    border-radius: 4px;
+  }
+}

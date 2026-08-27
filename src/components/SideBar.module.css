@@ -1,0 +1,10 @@
+.sideBar {
+  background: green;
+  position: absolute;
+  right: 0%;
+  left: 50%;
+  top: 0%;
+  bottom: 0%;
+  z-index: 10;
+  overflow-y: hidden;
+}

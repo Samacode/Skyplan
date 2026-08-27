@@ -1,0 +1,25 @@
+.card-route {
+  inline-size: 100%;
+  position: relative;
+  color: white;
+}
+
+.card-route img {
+  display: block;
+  object-fit: cover;
+  inline-size: 100%;
+  block-size: 400px;
+  border-radius: 10px;
+}
+
+.card-route-text {
+  position: absolute;
+  left: 0%;
+  bottom: 0%;
+  padding: 20px;
+  font-weight: 700;
+}
+
+.card-route-text h1 {
+  font-size: 1.5rem;
+}

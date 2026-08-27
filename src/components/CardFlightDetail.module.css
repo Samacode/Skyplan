@@ -1,0 +1,41 @@
+.cardFlightDetail {
+  background-color: #f5f7f9;
+  color: #000;
+  --margin-y: 2rem;
+  padding-block: 2rem;
+  margin-block-end: 2rem;
+}
+
+.cardFlightDetail h1 {
+  font-size: 1rem;
+  font-weight: 400;
+  margin-inline-start: 3%;
+}
+
+.calendar {
+  display: flex;
+  gap: 3%;
+  margin-inline-start: 11.6%;
+  margin-block: var(--margin-y);
+}
+
+.fTime {
+  display: flex;
+  gap: 3%;
+  margin-inline-start: 5%;
+  margin-block: var(--margin-y);
+}
+
+.flight {
+  display: flex;
+  gap: 3%;
+  margin-block: var(--margin-y);
+  margin-inline-start: 11.6%;
+}
+
+.sTime {
+  display: flex;
+  gap: 3%;
+  margin-block: var(--margin-y);
+  margin-inline-start: 5%;
+}

@@ -1,0 +1,28 @@
+.icon {
+  inline-size: 20px;
+  block-size: 20px;
+}
+
+.test-border {
+  border: 2px solid red;
+}
+
+/* input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none;
+  -webkit-appearance: none;
+} */
+
+.navbar-hidden {
+  @media screen and (max-width: 800px) {
+    display: none;
+  }
+}
+
+.flex-item {
+  display: flex;
+  gap: 20px;
+
+  @media (min-width: 1000px) {
+    display: block;
+  }
+}

@@ -1,0 +1,29 @@
+.spoilerBlock {
+  display: inline-block;
+  transition:
+    filter 0.3s ease,
+    background-color 0.3s ease;
+}
+
+/* Hidden state: Blurs content and protects against text highlighting */
+.spoilerBlock p {
+  filter: blur(6px);
+  background-color: rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Optional high-contrast fallback for hidden state */
+.spoilerBlock.hidden * {
+  pointer-events: none;
+}
+
+/* Revealed state: Removes the blur cleanly */
+.spoilerBlock.revealed {
+  filter: blur(0);
+  background-color: transparent;
+  cursor: default;
+  user-select: auto;
+  -webkit-user-select: auto;
+}

@@ -1,0 +1,47 @@
+.cardFlight {
+  background: #fff;
+  max-inline-size: 90%;
+  margin-inline: auto;
+  margin-block-end: 1.75rem;
+  align-items: center;
+  border-radius: 1rem;
+  box-shadow: 4px 4px 10px rgba(211, 211, 211, 0.3);
+}
+
+.cards {
+  flex: 1;
+}
+
+.cardPrice {
+  padding-inline: 1.25rem;
+  text-align: center;
+  border-top: 1px solid #dddddd;
+  padding-block: 1rem;
+}
+
+.cardPrice p {
+  font-size: 2.25rem;
+  line-height: 2.5;
+}
+
+.cardPrice button {
+  cursor: pointer;
+  padding: 1rem 0.5rem;
+  color: #fff;
+  background-color: #009688;
+  border-radius: 0.25rem;
+}
+
+@media (min-width: 1000px) {
+  .cardFlight {
+    display: flex;
+  }
+
+  .cards {
+    border-right: 1px solid #ddd;
+  }
+
+  .cardPrice {
+    border: transparent;
+  }
+}

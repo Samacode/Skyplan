@@ -1,0 +1,107 @@
+.main {
+  color: #000;
+  /* border: 1px solid red; */
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px 2px rgba(0, 0, 0, 0.2);
+  max-width: 350px;
+  padding: 10px 15px;
+  margin-inline: auto;
+  font-weight: 400;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  @media (width > 1000px) {
+    min-width: 350px;
+  }
+}
+
+.main button {
+  padding: 10px 50px;
+  margin-block: 20px;
+  background-color: #009688;
+  color: #fff;
+  border-radius: 30px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.brand {
+  color: #009688;
+  font-weight: 700;
+  font-size: 1.5rem;
+  padding-block: 10px;
+}
+
+.head {
+  font-weight: 700;
+}
+
+.impt {
+  color: #009688;
+}
+
+.value {
+  font-weight: 700;
+}
+
+.flight {
+  padding: 10px 0;
+}
+
+.flight h1 {
+  font-weight: 600;
+  margin-block-end: 10px;
+}
+
+.flight div {
+  margin-block-start: 10px;
+}
+
+.flight p {
+  /* line-height: 34px; */
+}
+
+.section {
+  border-top: 1px solid #dddddd;
+  /* border-bottom: 1px solid #dddddd; */
+  width: fit-content;
+  padding: 10px 0px;
+}
+
+.info {
+  margin: 10px 0px;
+  border-top: 1px solid #ddd;
+}
+
+.info h1 {
+  font-weight: 600;
+  padding-block-start: 10px;
+}
+
+.info p {
+  line-height: 35px;
+}
+
+.info span {
+  display: flex;
+  justify-content: space-between;
+}
+
+.payment {
+  margin: 10px 0px;
+  border-top: 1px solid #ddd;
+}
+
+.payment h1 {
+  font-weight: 600;
+  padding-block-start: 10px;
+}
+
+.payment p {
+  line-height: 35px;
+}
+
+.payment span {
+  display: flex;
+  justify-content: space-between;
+}

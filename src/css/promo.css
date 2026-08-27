@@ -1,0 +1,9 @@
+.promo {
+  background-image: url("/skyplane.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  inline-size: 100%;
+  padding: 50px;
+  color: white;
+}
